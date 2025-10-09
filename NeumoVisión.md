@@ -3,7 +3,7 @@
 Este proyecto fue realizado por los siguientes estudiantes del pregrado en Ingeniería Biomédica:
 - Valentina Padierna Valencia
 - Ismael Restrepo Prisco
-- Ana Sofía Zapata Valdés
+- Ana Sofia Zapata Valdés
 - Leidy Dahiana Espinal Ángel
 - Sara Correa
 
