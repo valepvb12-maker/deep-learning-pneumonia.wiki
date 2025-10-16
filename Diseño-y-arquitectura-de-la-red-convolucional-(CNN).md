@@ -25,3 +25,5 @@ Densa final (1, Sigmoid):
 
 6)Salida
 Clasificación binaria (Normal / Neumonía).
+<img width="1024" height="404" alt="CNN" src="https://github.com/user-attachments/assets/fab356dd-47dd-45d6-8511-10e61bcf4b7e" />
+
