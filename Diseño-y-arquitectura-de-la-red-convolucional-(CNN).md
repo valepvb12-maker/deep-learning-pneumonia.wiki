@@ -7,8 +7,7 @@ BN estabiliza el entrenamiento.
 ReLU evita el problema de gradiente desvanecido.
 
 MaxPooling (2×2) tras las primeras capas:
-(reduce progresivamente dimensiones.
-Previene sobreajuste
+reduce progresivamente dimensiones.
 
 3) Regularización
 Dropout (0.3 en convolucional, 0.5 en densas):
