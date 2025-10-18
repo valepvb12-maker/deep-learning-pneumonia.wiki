@@ -1,6 +1,7 @@
 ## Objetivo
 
-### Integrar un RAG experto en neumonía que responda preguntas en español combinando recuperación semántica (FAISS + embeddings) y un generador (LLM) condicionado solo por el contexto recuperado. El notebook implementa todo el flujo: creación del corpus, troceo, indexación, recuperación, construcción de prompt y generación controlada.
+### 
+Integrar un RAG experto en neumonía que responda preguntas en español combinando recuperación semántica (FAISS + embeddings) y un generador (LLM) condicionado solo por el contexto recuperado. El notebook implementa todo el flujo: creación del corpus, troceo, indexación, recuperación, construcción de prompt y generación controlada.
 
 ## Datos y pipeline
 
