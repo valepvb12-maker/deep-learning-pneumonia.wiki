@@ -1,4 +1,5 @@
-<img width="532" height="259" alt="image" src="https://github.com/user-attachments/assets/0f6f0758-3503-41d1-8582-b37d24cf4c6e" />
+
+<img width="871" height="306" alt="image" src="https://github.com/user-attachments/assets/e56ec508-7da6-4edc-893a-f83a77d03292" />
 
 Acurracy: 
 El modelo acertó en el 83 % de las predicciones totales, tanto normales como con neumonía, de las 624 imágenes del conjunto de prueba, aproximadamente 520 fueron clasificadas correctamente y unas 104 se confundieron la mayoría de los errores provienen de confundir imágenes normales como neumonía (falsos positivos).
